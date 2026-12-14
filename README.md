@@ -1,7 +1,11 @@
 # Transport Orders API
 
 REST API developed with **Java 17**, **Spring Boot 3.3.5**, **Spring Security (JWT)**, **Spring Data JPA**, **Swagger / OpenAPI 3**, **JUnit 5 + Mockito**, and **Docker**.
+## Running with Docker
 
+1. Start PostgreSQL and the API:
+   ```bash
+   docker compose up --build
 ## Architecture & Project Structure
 
 ```text
